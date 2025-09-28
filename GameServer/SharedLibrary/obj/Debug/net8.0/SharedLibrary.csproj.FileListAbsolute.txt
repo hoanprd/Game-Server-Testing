@@ -1,0 +1,12 @@
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\bin\Debug\net8.0\SharedLibrary.deps.json
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\bin\Debug\net8.0\SharedLibrary.dll
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\bin\Debug\net8.0\SharedLibrary.pdb
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.AssemblyInfoInputs.cache
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.AssemblyInfo.cs
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.csproj.CoreCompileInputs.cache
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.sourcelink.json
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.dll
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\refint\SharedLibrary.dll
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\SharedLibrary.pdb
+E:\PostGitHub\Game-Server-Testing\GameServer\SharedLibrary\obj\Debug\net8.0\ref\SharedLibrary.dll
